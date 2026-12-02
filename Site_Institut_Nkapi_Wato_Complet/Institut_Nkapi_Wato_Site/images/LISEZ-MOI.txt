@@ -1,0 +1,2 @@
+Dépose tes images dans ce dossier. Exemple : photo-ecole.jpg
+Puis utilise <img src="images/photo-ecole.jpg" alt="..." class="img-fluid"> dans une page HTML.
